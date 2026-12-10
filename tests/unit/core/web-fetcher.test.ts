@@ -32,7 +32,8 @@ const mockPageUrl = jest.fn<Page['url']>();
 const mockPage$ = jest.fn<Page['$']>();
 const mockPage$$ = jest.fn<Page['$$']>();
 const mockPageIsClosed = jest.fn<Page['isClosed']>();
-const mockPageSetUserAgent = jest.fn<Page['setUserAgent']>();
+// Page['setUserAgent'] is overloaded (a string, or an options object), which jest.fn cannot type.
+const mockPageSetUserAgent = jest.fn<(userAgent: string) => Promise<void>>();
 const mockNewPage = jest.fn<Browser['newPage']>();
 const mockBrowserClose = jest.fn<Browser['close']>();
 const mockBrowserProcess = jest.fn<Browser['process']>().mockReturnValue(null);
@@ -103,7 +104,7 @@ describe('🕸️ web-fetcher', () => {
       $: mockPage$ as any,
       $$: mockPage$$ as any,
       isClosed: mockPageIsClosed,
-      setUserAgent: mockPageSetUserAgent,
+      setUserAgent: mockPageSetUserAgent as unknown as Page['setUserAgent'],
     };
     mockBrowserObject = {
       newPage: mockNewPage,
