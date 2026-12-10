@@ -16,7 +16,7 @@ Install the following tools before using the application:
 | Tool                          | Install Command                                            |
 | ----------------------------- | ---------------------------------------------------------- |
 | Go ≥ 1.20                     | [https://golang.org/dl/](https://golang.org/dl/)           |
-| Node.js ≥ 18.x (includes npm) | [https://nodejs.org/](https://nodejs.org/)                 |
+| Node.js ≥ 22.12 (includes npm) | [https://nodejs.org/](https://nodejs.org/)                |
 | Wails CLI                     | `go install github.com/wailsapp/wails/v2/cmd/wails@latest` |
 | Portapack CLI                 | `npm install -g portapack`                                 |
 

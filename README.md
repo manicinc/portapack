@@ -27,6 +27,8 @@ _Minimal input. Maximal output._
 
 ### 📦 Install
 
+Requires Node.js 22.12.0 or later.
+
 ```bash
 # Global CLI (recommended)
 npm install -g portapack
