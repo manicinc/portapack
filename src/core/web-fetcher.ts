@@ -4,7 +4,7 @@
  * including recursive site crawling capabilities.
  */
 
-import * as puppeteer from 'puppeteer';
+import type * as puppeteer from 'puppeteer';
 import * as fs from 'fs/promises';
 import { Logger } from '../utils/logger'; // Assuming logger is in ../utils
 import { BuildResult, PageEntry, BundleMetadata } from '../types'; // Assuming types are defined here
@@ -19,6 +19,18 @@ const PUPPETEER_LAUNCH_OPTIONS: puppeteer.LaunchOptions = {
     '--disable-dev-shm-usage', // Recommended for Docker/CI
   ],
 };
+
+/**
+ * Launches a browser, loading Puppeteer only now. Puppeteer 26 is an ES module, and the CLI
+ * is a CommonJS bundle: a top-level import would load it on every CLI start (even for
+ * `--version`), so it is imported on the first fetch instead.
+ *
+ * @returns {Promise<puppeteer.Browser>} The launched browser.
+ */
+async function launchBrowser(): Promise<puppeteer.Browser> {
+  const { launch } = await import('puppeteer');
+  return launch(PUPPETEER_LAUNCH_OPTIONS);
+}
 
 // Default Page Navigation Options (Consider making configurable)
 const DEFAULT_PAGE_TIMEOUT = 30000; // 30 seconds
@@ -47,7 +59,7 @@ export async function fetchAndPackWebPage(
 
   try {
     logger?.debug('Launching browser...');
-    browser = await puppeteer.launch(PUPPETEER_LAUNCH_OPTIONS);
+    browser = await launchBrowser();
     logger?.debug(`Browser launched successfully (PID: ${browser.process()?.pid}).`);
     const page = await browser.newPage();
     logger?.debug(`New page created for ${url}`);
@@ -201,7 +213,7 @@ async function crawlWebsite(
 
     // Launch browser *after* validating URL
     logger?.debug('Launching browser for crawl...');
-    browser = await puppeteer.launch(PUPPETEER_LAUNCH_OPTIONS);
+    browser = await launchBrowser();
     logger?.debug(`Browser launched for crawl (PID: ${browser.process()?.pid}).`);
 
     // Initial queue setup

@@ -19,8 +19,8 @@ The easiest way to use PortaPack is with our desktop application:
 For advanced users and automation:
 
 **Prerequisites:**
-- Node.js (v16.0.0+)
-- npm (v8.0.0+)
+- Node.js (v22.12.0+)
+- npm (v10.0.0+)
 
 **Quick Installation:**
 

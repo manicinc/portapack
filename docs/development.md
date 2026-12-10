@@ -2,8 +2,8 @@
 
 ## 📋 Prerequisites
 
-- **Node.js**: v18+ (recommended v20)
-- **npm**: v9+
+- **Node.js**: v22.12.0+ (CI runs 22.x and 24.x)
+- **npm**: v10+
 - **Git**
 
 ### Optional Tools

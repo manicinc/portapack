@@ -25,7 +25,7 @@ export default defineConfig([
     outDir: 'dist/cli',
     format: ['cjs'], // ✅ Required for CLI to work with npx
     platform: 'node',
-    target: 'node18',
+    target: 'node22',
     splitting: false,
     clean: true, // Wipe dist/cli clean on each build
     dts: false, // No types for CLI
@@ -55,7 +55,7 @@ export default defineConfig([
     outDir: 'dist',
     format: ['esm'], // ✅ Modern ESM output for consumers
     platform: 'node',
-    target: 'node18',
+    target: 'node22',
     splitting: false,
     clean: false, // Don't wipe CLI build!
     dts: true, // ✅ Generate TypeScript declarations
