@@ -7,7 +7,7 @@ hero:
   text: Bundle any HTML or site into one optimized file.
   tagline: Recursively crawl, embed, and minify all scripts, styles, and images into a single portable .html.
   image:
-    src: https://res.cloudinary.com/dwaypfftw/image/upload/v1744373244/portapack-transparent_qlyfpm.png
+    src: /portapack-transparent.png
     alt: PortaPack Logo
   actions:
     - theme: brand
@@ -39,5 +39,5 @@ features:
     title: Open Source & Developer Friendly
     details: MIT licensed, tested, documented, and easy to contribute to.
 
-footer: Built by [Manic.agency](https://manic.agency) — Open Source & Empowering Designers and Developers
+footer: Built by [Manic Agency](https://manic.agency) · MIT Licensed Open Source
 ---

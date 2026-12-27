@@ -60,7 +60,6 @@ Choose your operating system below to download the latest desktop release:
 
 - 📖 **Documentation**: [Getting Started Guide](/getting-started)
 - 🐛 **Issues**: [Report bugs on GitHub](https://github.com/manicinc/portapack/issues)
-- 💬 **Community**: [Join our Discord](https://discord.gg/AdJQpDsG)
 - 🔗 **Full Release Notes**: [View on GitHub](https://github.com/manicinc/portapack/releases/tag/desktop-v0.1.0)
 
 ## 🔮 Upcoming Releases
