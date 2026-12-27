@@ -89,6 +89,7 @@ const result = await pack('https://example.com', {
 
 // Save to disk
 fs.writeFileSync('output.html', result.html);
+```
 
 ### Advanced API Usage
 

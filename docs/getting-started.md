@@ -126,7 +126,7 @@ const multiPageBundle = await bundleMultiPageHTML([
 
 ## Configuration
 
-See our full [Configuration Guide](https://manicinc.github.io/portapack/configuration) for detailed options.
+See our full [Configuration Guide](/configuration) for detailed options.
 
 ## CLI Options
 
@@ -137,28 +137,28 @@ PortaPack offers many command-line options for customizing the bundling process:
 portapack --help
 ```
 
-For details, see the [CLI Reference](https://manicinc.github.io/portapack/cli).
+For details, see the [CLI Reference](/cli).
 
 ## Next Steps
 
 - 📦 [Download Desktop App](/releases) (if you haven't already)
-- 📖 [Explore CLI Options](https://manicinc.github.io/portapack/cli)
-- 🛠 [Advanced Configuration](https://manicinc.github.io/portapack/configuration)
-- 💻 [API Reference](https://manicinc.github.io/portapack/api/README.html)
+- 📖 [Explore CLI Options](/cli)
+- 🛠 [Advanced Configuration](/configuration)
+- 💻 [API Reference](/api/README)
 
 ## Troubleshooting
 
-Encountering issues? Check our [Troubleshooting Guide](https://manicinc.github.io/portapack/troubleshooting)
+Encountering issues? Check our [Troubleshooting Guide](/troubleshooting)
 
 ## Contributing
 
 Interested in improving PortaPack?
 
-- [View Contributing Guidelines](https://manicinc.github.io/portapack/contributing)
+- [View Contributing Guidelines](/contributing)
 
 ## Support
 
 - 🐛 [Report an Issue](https://github.com/manicinc/portapack/issues)
-- 💬 [Community Support](https://discord.gg/DzNgXdYm)
+- 💬 [GitHub Discussions](https://github.com/manicinc/portapack/discussions)
 
-Built by [Manic.agency](https://manic.agency)
+Built by [Manic Agency](https://manic.agency)
