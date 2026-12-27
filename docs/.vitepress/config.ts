@@ -38,7 +38,7 @@ export default defineConfig({
       property: 'og:description',
       content: 'Bundle & Minify HTML into a Single Portable File'
     }],
-    ['meta', { property: 'og:image', content: '/portapack.jpg' }],
+    ['meta', { property: 'og:image', content: 'https://portapack.app/portapack.jpg' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ...gaHead
   ],
