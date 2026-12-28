@@ -15,13 +15,13 @@ _Minimal input. Maximal output._
 
 ## 📚 Documentation
 
-- [📖 Getting Started](https://manicinc.github.io/portapack/getting-started)
-- [⚙️ CLI Reference](https://manicinc.github.io/portapack/cli)
-- [🛠 Configuration Guide](https://manicinc.github.io/portapack/configuration)
-- [💻 API Reference](https://manicinc.github.io/portapack/api/)
-- [🏛️ Architecture](https://manicinc.github.io/portapack/architecture/)
-- [🚧 Roadmap](https://manicinc.github.io/portapack/roadmap/)
-- [🤝 Contributing Guidelines](https://manicinc.github.io/portapack/contributing)
+- [📖 Getting Started](https://portapack.app/getting-started)
+- [⚙️ CLI Reference](https://portapack.app/cli)
+- [🛠 Configuration Guide](https://portapack.app/configuration)
+- [💻 API Reference](https://portapack.app/api/)
+- [🏛️ Architecture](https://portapack.app/architecture/)
+- [🚧 Roadmap](https://portapack.app/roadmap/)
+- [🤝 Contributing Guidelines](https://portapack.app/contributing)
 
 ## 🚀 Quick Start
 

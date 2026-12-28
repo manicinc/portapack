@@ -175,6 +175,6 @@ npx portapack ./index.html -o bundle.html
 
 ## Related Resources
 
-- [Getting Started](https://manicinc.github.io/portapack/getting-started)
-- [API Reference](https://manicinc.github.io/portapack/api/)
-- [Configuration Guide](https://manicinc.github.io/portapack/configuration)
+- [Getting Started](https://portapack.app/getting-started)
+- [API Reference](https://portapack.app/api/)
+- [Configuration Guide](https://portapack.app/configuration)
